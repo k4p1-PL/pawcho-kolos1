@@ -1,5 +1,5 @@
 # ETAP 1: Budowanie (Builder) - używamy lekkiego obrazu golang na bazie alpine
-FROM golang:1.22-alpine AS builder
+FROM golang:alpine AS builder
 
 # Instalacja certyfikatów SSL (potrzebne do zapytań HTTPS do API pogodowego w pustym obrazie scratch)
 RUN apk --no-cache add ca-certificates
